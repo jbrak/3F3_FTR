@@ -504,7 +504,10 @@ for i in k:
 r_emp_plot = np.array(list(r_emp.values()))
 r_auto_plot = np.array(list(r_auto.values()))
 
-# print(np.array(list(r_emp.values())).imag)
+# print(np.angle(r_emp_plot))
+# print(np.angle(r_auto_plot))
+# print(r_emp_plot)
+# print(r_auto_plot)
 
 # Produce a graph plotting the empirically calcualted autocorrelation against
 # the predicted value from the model for diferent valus of k
